@@ -1,0 +1,7 @@
+/home/diego/eclipse-workspace/recoveryloop-api/src/test/java/app/recovery/loop/api/ApplicationTests.java
+/home/diego/eclipse-workspace/recoveryloop-api/src/test/java/app/recovery/loop/api/ai/OpenClawClientTest.java
+/home/diego/eclipse-workspace/recoveryloop-api/src/test/java/app/recovery/loop/api/ingestion/HealthAutoExportIngestionServiceTest.java
+/home/diego/eclipse-workspace/recoveryloop-api/src/test/java/app/recovery/loop/api/ingestion/HealthMetricSampleExtractionServiceTest.java
+/home/diego/eclipse-workspace/recoveryloop-api/src/test/java/app/recovery/loop/api/report/DailyHealthSnapshotServiceTest.java
+/home/diego/eclipse-workspace/recoveryloop-api/src/test/java/app/recovery/loop/api/report/DailyReportGenerationServiceTest.java
+/home/diego/eclipse-workspace/recoveryloop-api/src/test/java/app/recovery/loop/api/report/ReportPromptBuilderTest.java

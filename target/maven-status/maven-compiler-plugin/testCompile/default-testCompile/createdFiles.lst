@@ -1,0 +1,8 @@
+app/recovery/loop/api/ingestion/HealthAutoExportIngestionServiceTest.class
+app/recovery/loop/api/report/ReportPromptBuilderTest.class
+app/recovery/loop/api/ai/OpenClawClientTest.class
+app/recovery/loop/api/ApplicationTests$RepositoryMocksConfig.class
+app/recovery/loop/api/report/DailyReportGenerationServiceTest.class
+app/recovery/loop/api/ingestion/HealthMetricSampleExtractionServiceTest.class
+app/recovery/loop/api/report/DailyHealthSnapshotServiceTest.class
+app/recovery/loop/api/ApplicationTests.class

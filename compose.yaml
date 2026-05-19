@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: recoveryloop-postgres
+    environment:
+      POSTGRES_DB: recoveryloop
+      POSTGRES_USER: recoveryloop
+      POSTGRES_PASSWORD: recoveryloop
+    ports:
+      - "5433:5433"
+    volumes:
+      - recoveryloop_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U recoveryloop -d recoveryloop"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  recoveryloop_postgres_data:
